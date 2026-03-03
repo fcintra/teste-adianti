@@ -1,0 +1,24 @@
+# Database
+# NOTA: app/database/database.db NÃO está ignorado para ser incluído na entrega
+database/*.db
+database/*.db-journal
+*.db-journal
+# Mantém app/database/database.db para entrega
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
